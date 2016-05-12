@@ -81,7 +81,7 @@ Prediction error in percent for various classification algorithms
 | DecTree              | 1,196           | 2,153          | 1,194             | 5,742                | 5,981       |
 | SVM                  | 0,957           | 1,675          | 1,435             | 2,871                | 4,067       |
 | k Nearest Neighbours | 16,268          | 12,44          | 2,871             | 58,373               | 75,359      |
-| MLP NeuNet           | 1,675           | 3,589          | 1,914             | 2,632                | 8,134       |
+| Multi-layer Perceptron | 1,675           | 3,589          | 1,914             | 2,632                | 8,134       |
 | Naive Bayes          | 19,378          | 15,55          | 2,871             | 38,278               | 38,517      |
 | Random Forest        | 1,675           | 3,349          | 2,632             | 1,914                | 4,545       |
 
