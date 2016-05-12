@@ -3,7 +3,7 @@
 * Collection of data from wikipedia natural disaster event categories
 * Start to build event taxonomy [1]
  * The categories are too dissimilar to crawl. Also they contain a lot of unusable data which I would have to clean up manually. Therefore building the taxonomy by hand is more efficient.
-* Comparrison of various classification algorithms (flat hierarchy) [2]
+* Comparrison of various classification algorithms (flat hierarchy) on the gathered natural disaster data [2]
 * Start of testing of hierarchy clasification
 
 [1]
