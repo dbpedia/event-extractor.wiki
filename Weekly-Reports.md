@@ -1,6 +1,7 @@
 # Week 05/09/16 - 05/13/16
 
 * Collection of data from wikipedia natural disaster event categories
+     * The categories are too dissimilar to crawl. Also they contain a lot of unusable data which I would have to clean up manually. Therefore building the taxonomy by hand is more efficient.
 * Start to build event taxonomy [1]
 * Comparrison of various classification algorithms (flat hierarchy) [2]
 * Start of testing of hierarchy clasification
