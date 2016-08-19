@@ -1,4 +1,4 @@
-# Week 05/16/16 - 05/20/16
+# Week 05/23/16 - 05/27/16
 
 * Solved problem with rapidminer which were a result of incorrect preprocessing and formatting.
 
