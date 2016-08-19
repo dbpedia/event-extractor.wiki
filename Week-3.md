@@ -1,1 +1,3 @@
-blank
+Solved problem with rapidminer which were a result of incorrect preprocessing and formatting.
+
+Had a talk with my mentor about the suitability of Rapidminer. He advised me to avoid it and either work with ... or switch to a another solution altogether. I decided to work with the Apache Spark Mllib package to also ensure scalability.
