@@ -1,4 +1,4 @@
-# Week 05/23/16 - 05/27/16
+# Week 05/30/16 - 06/02/16
 
 * Implementing SVM algorithm using Apache Spark and MLlIb
 * Managed to run first tests on the system with binary classification of example tests on simple unannotated tests.
