@@ -1,4 +1,4 @@
-# Week 06/06/16 - 06/10/16
+# Week 06/13/16 - 06/17/16
 
 * Added evaluation via Precision and Recall
 * For some reason the values which I presumed very good until then dropped to values around 50%
